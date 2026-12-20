@@ -1,0 +1,15 @@
+{
+  "name": "Dimitrovgrad 80",
+  "symbol": "DIM80",
+  "description": "Дигитален юбилеен токен по повод 80-годишнината на Димитровград, България, през 2027 г. Независима гражданска инициатива.",
+  "image": "https://raw.githubusercontent.com/Deyan80/dim80-metadata/main/dim80.png",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/Deyan80/dim80-metadata/main/dim80.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
